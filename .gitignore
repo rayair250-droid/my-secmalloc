@@ -1,0 +1,5 @@
+*.o
+*.so
+test
+libmy_secmalloc.so
+libhook_malloc.so
